@@ -16,13 +16,13 @@ class TinaPaolaVarela:
         self.location = "Colombia 🇨🇴"
         self.role = "Junior Data Analyst"
         self.passion = "Transforming data into actionable insights"
-        self.education = ["Keycode Bootcamp", "Talento Tech"]
+        self.education = ["Keycode Bootcamp", "Talento Tech" , " SENA",]
         self.languages = ["Spanish", "English"]
         self.hobbies = ["🧁 Baking", "🎨 Art", "🤘 Metal Music", "🌲 Nature"]
     
     def current_focus(self):
         return [
-            "📊 Building interactive dashboards",
+            "📊 Building interactive dashboards whith PowerBi",
             "🐍 Mastering Python for data science",  
             "📈 Learning advanced DAX measures",
             "🤝 Contributing to open source projects"
