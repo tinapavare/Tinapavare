@@ -5,7 +5,7 @@
 </p>
 
 
-## <div align="center">🚀 **About Me** 🚀</div>
+## <div align="center"> **About Me**  </div>
 
 <div align="center">
   
@@ -18,18 +18,18 @@ class TinaPaolaVarela:
         self.passion = "Transforming data into actionable insights"
         self.education = ["Keycode Bootcamp", "Talento Tech" , " SENA",]
         self.languages = ["Spanish", "English"]
-        self.hobbies = ["🧁 Baking", "🎨 Art", "🤘 Metal Music", "🌲 Nature"]
+        self.hobbies = [" Baking", " Art", " Metal Music", " Nature"]
     
     def current_focus(self):
         return [
-            "📊 Building interactive dashboards whith PowerBi",
-            "🐍 Mastering Python for data science",  
-            "📈 Learning advanced DAX measures",
-            "🤝 Contributing to open source projects"
+            " Building interactive dashboards whith PowerBi",
+            " Mastering Python for data science",  
+            " Learning advanced DAX measures",
+            " Contributing to open source projects"
         ]
 
 me = TinaPaolaVarela()
-print("¡Hola! Let's explore the world of data together! 🌟")
+print("¡Hola! Let's explore the world of data together! ")
 ```
 
 </div>
@@ -62,11 +62,11 @@ print("¡Hola! Let's explore the world of data together! 🌟")
 
 ---
 
-## <div align="center">💼 **What I Do** 💼</div>
+## <div align="center"> **What I Do**  </div>
 
 <div align="center">
   
-| 🔍 **Data Exploration** | 🧹 **Data Cleaning** | 📊 **Visualization** | 📈 **Statistical Analysis** |
+|  **Data Exploration** |  **Data Cleaning** | **Visualization** |  **Statistical Analysis** |
 |:---:|:---:|:---:|:---:|
 | Transform raw data into meaningful insights | Prepare datasets for optimal analysis | Create interactive dashboards | Extract patterns and trends |
 
@@ -78,23 +78,23 @@ print("¡Hola! Let's explore the world of data together! 🌟")
 
 ---
 
-## <div align="center">🌱 **Currently Learning** 🌱</div>
+## <div align="center">  **Currently Learning**  </div>
 
 <div align="center">
   
 ```mermaid
 graph LR
-    A[🔄 Git Workflows] --> B[📊 Advanced DAX]
-    B --> C[🤖 Machine Learning]
-    C --> D[☁️ Cloud Analytics]
-    D --> E[🎯 Advanced Python]
+    A[ Git Workflows] --> B[📊 Advanced DAX]
+    B --> C[ Machine Learning]
+    C --> D[ Cloud Analytics]
+    D --> E[ Advanced Python]
 ```
 
 </div>
 
 ---
 
-## <div align="center">🤝 **Let's Connect** 🤝</div>
+## <div align="center"> **Let's Connect** </div>
 
 <div align="center">
   
@@ -120,7 +120,7 @@ graph LR
 
 <div align="center">
   
-### 📈 **Activity Graph**
+###  **Activity Graph**
 [![Tina's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tinapavare&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/tinapavare)
 
 </div>
@@ -132,11 +132,11 @@ graph LR
 <div align="center">
 
 ```
-🧁 I bake the most delicious cakes while debugging code
-🎨 My art skills help me create beautiful data visualizations  
-🤘 Brutal Death Metal fuels my coding sessions
-🌲 Nature walks inspire my best analytical insights
-☕ Coffee + Data = Perfect combination
+ I bake the most delicious cakes while debugging code
+ My art skills help me create beautiful data visualizations  
+ Brutal Death Metal fuels my coding sessions
+ Nature walks inspire my best analytical insights
+ Coffee + Data = Perfect combination
 ```
 
 </div>
@@ -145,11 +145,11 @@ graph LR
 
 <div align="center">
   
-### 💭 *"Data is not just numbers, it's stories waiting to be told"* 💭
+###  *"Data is not just numbers, it's stories waiting to be told"* 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=tinapavare&color=FF6B9D&style=for-the-badge)
 
-**⭐ Don't forget to star my repositories if you find them interesting! ⭐**
+** Don't forget to star my repositories if you find them interesting! **
 
 </div>
 
